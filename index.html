@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Contador DMT3</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 2px solid #FFC72C;
+  border-radius: 20px;
+  padding: 8px 12px;
+  width: 160px;
+  font-size: 18px;
+}
+
+button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="counter">
+  <button onclick="change(-1)">🗑️</button>
+  <span id="qty">1</span>
+  <button onclick="change(1)">+</button>
+</div>
+
+<script>
+let qty = 1;
+function change(v){
+  qty = Math.max(0, qty + v);
+  document.getElementById("qty").innerText = qty;
+}
+</script>
+
+</body>
+</html>
